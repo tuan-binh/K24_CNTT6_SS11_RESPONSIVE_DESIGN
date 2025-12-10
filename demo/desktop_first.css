@@ -1,0 +1,41 @@
+/* reset css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* css */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.box {
+  width: calc(100% / 3 - 6.8px);
+  height: 100px;
+  background-color: red;
+}
+
+/* tablet - 1024px */
+@media screen and (max-width: 1024px) {
+  /* ghi đè CSS */
+  .box {
+    width: calc(100% / 2 - 5px);
+  }
+}
+
+/* mobile - 428px */
+@media screen and (max-width: 428px) {
+  .box {
+    width: 100%;
+  }
+}
+
+/* 600px - 900px thì xuất hiện 4 ô trên 1 hàng */
+@media screen and (min-width: 600px) and (max-width: 900px) {
+  .box {
+    width: calc(100% / 4 - 7.5px);
+  }
+}
